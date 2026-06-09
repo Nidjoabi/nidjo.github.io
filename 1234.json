@@ -1,0 +1,11 @@
+{
+  "name": "MyNFT #1234",
+  "description": "My first ERC721 NFT on Sepolia testnet",
+  "image": "https://placehold.co/400x400?text=NFT+1234",
+  "attributes": [
+    {
+      "trait_type": "TokenId",
+      "value": "1234"
+    }
+  ]
+}
